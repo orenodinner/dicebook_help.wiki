@@ -1,4 +1,4 @@
-# dicebookは作品と世界観を構築します。
+# dicebookは作品と世界観を構築するツールです。
 ---
 
 dicebookは
